@@ -24,3 +24,11 @@ Und dasselbe in Ruby weils so schön ist
     # it is ruby Code. 
   end
 ```
+
+```javascript
+.module exmample( function foo() {
+  // javascript code
+  this.a = 22;
+  this.b = false;
+})
+```
