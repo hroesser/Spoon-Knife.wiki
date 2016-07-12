@@ -24,6 +24,7 @@ Und dasselbe in Ruby weils so schön ist
     # it is ruby Code. 
   end
 ```
+Dasselbe mit javascript
 
 ```javascript
 .module exmample( function foo() {
